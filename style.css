@@ -991,6 +991,10 @@ body {
 }
 
 /* Open Source */
+#open-source {
+    scroll-margin-top: 100px;
+}
+
 .opensource-grid {
     display: grid;
     grid-template-columns: 1fr;

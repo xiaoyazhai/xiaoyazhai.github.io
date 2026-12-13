@@ -1,0 +1,57 @@
+/* Responsive overrides for the legacy thermal project page. */
+.thermal-project-page {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 24px 16px;
+  overflow-x: hidden;
+}
+
+.thermal-project-page *,
+.thermal-project-page *::before,
+.thermal-project-page *::after {
+  box-sizing: border-box;
+}
+
+.thermal-project-page table[id="table2"] {
+  width: min(1210px, 100%);
+  max-width: 100%;
+  margin: 20px auto;
+}
+
+.thermal-project-page table[width="800"] {
+  width: min(800px, 100%);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.thermal-project-page img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .thermal-project-page {
+    padding: 16px 12px;
+  }
+
+  .thermal-project-page table[id="table2"] tr {
+    display: block;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #dce3ea;
+  }
+
+  .thermal-project-page table[id="table2"] td {
+    display: block;
+    width: 100% !important;
+    padding: 8px 10px;
+  }
+
+  .thermal-project-page table[id="table2"] td[colspan="2"] {
+    padding: 0 0 10px;
+  }
+
+  .thermal-project-page table[id="table2"] td[bgcolor] {
+    font-weight: 700;
+  }
+}

@@ -437,3 +437,31 @@ h7 {
 	padding-bottom: 0.3em;
 }
 
+@media (max-width: 640px) {
+	body {
+		max-width: 100%;
+		margin: 0;
+		padding: 12px 16px 24px;
+		box-sizing: border-box;
+	}
+
+	#layout-content {
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.course-table-wrap {
+		max-width: 100%;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	.course-schedule {
+		min-width: 760px;
+	}
+
+	img {
+		max-width: 100%;
+		height: auto;
+	}
+}
