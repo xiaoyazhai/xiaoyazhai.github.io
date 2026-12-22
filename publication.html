@@ -28,14 +28,24 @@
         }
         .accepted-paper .faculty-left {
             justify-content: center;
-            font-size: 15px;
+            align-items: stretch;
+        }
+        .accepted-paper .faculty-left img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--border-color);
+            border-radius: 3px;
         }
         .accepted-paper .publication-venue {
             margin: 0;
         }
+        .accepted-paper .faculty-right > span {
+            font-size: 15px;
+        }
         @media (max-width: 768px) {
             .accepted-paper {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
         }
 
@@ -133,23 +143,29 @@
         <div class="publications-list">
             <article class="faculty-card accepted-paper" id="subdivision-topology">
                 <div class="faculty-left">
-                    <div class="publication-venue">Computers &amp; Structures, 2026</div>
-                    <span>Accepted</span>
+                    <a href="./indexpics/2026-subd.png">
+                        <img src="./indexpics/2026-subd.png" width="897" height="780" alt="Subdivision surfaces showing three stages of topology optimization">
+                    </a>
                 </div>
                 <div class="faculty-right">
                     <h3 class="publication-title">57. Explicit isogeometric topology optimization via subdivision representation</h3>
                     <div class="publication-authors">Zepeng Wen, <strong>Xiaoya Zhai</strong>, Hongmei Kang*</div>
+                    <div class="publication-venue">Computers &amp; Structures, 2026</div>
+                    <span>Accepted</span>
                 </div>
             </article>
 
             <article class="faculty-card accepted-paper" id="metamaterial-roadmap">
                 <div class="faculty-left">
-                    <div class="publication-venue">Communications in Mathematics and Statistics, 2026</div>
-                    <span>Accepted</span>
+                    <a href="./indexpics/2026-roadmap.png">
+                        <img src="./indexpics/2026-roadmap.png" width="1212" height="578" alt="Diagram linking metamaterial length scales, physical fields, and functions">
+                    </a>
                 </div>
                 <div class="faculty-right">
                     <h3 class="publication-title">56. A Mathematical Roadmap for Multiscale, Multiphysics, and Multifunctional Metamaterial Design</h3>
                     <div class="publication-authors"><strong>Xiaoya Zhai*</strong>, Liuchao Jin, Jiacheng Han, Qingyu Xu, Enhao Zhang, Tianyang Sun, Tianjie Chen, Lili Wang, Jiangbei Hu, Wei Sha, Xiao-Ming Fu, Wei-Hsin Liao, Ligang Liu, Falai Chen</div>
+                    <div class="publication-venue">Communications in Mathematics and Statistics, 2026</div>
+                    <span>Accepted</span>
                 </div>
             </article>
 
