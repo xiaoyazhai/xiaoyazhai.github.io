@@ -217,6 +217,7 @@ function loadPubScrollBanner() {
     }
 
     const journalCodes = {
+        'Communications in Mathematics and Statistics': 'CMS',
         'Computers & Structures': 'C&S',
         'Computers and Structures': 'C&S',
         'International Journal of Mechanical Sciences': 'IJMS',
@@ -244,7 +245,7 @@ function loadPubScrollBanner() {
 
             const item = document.createElement('a');
             item.className = 'pub-scroll-item';
-            item.href = paperLink ? paperLink.getAttribute('href') : '#year-2026';
+            item.href = paperLink ? paperLink.getAttribute('href') : '#' + (card.id || yearHeading.id);
             item.title = `${title} — ${venue}`;
             if (paperLink && /^https?:\/\//.test(item.href)) {
                 item.target = '_blank';
